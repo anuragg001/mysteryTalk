@@ -8,7 +8,7 @@ type ConnectionObject = {
 }
 const connection:ConnectionObject = {};
 
-//void -> mean ts doesn't care which datatype is returinging 
+//void -> mean ts doesn't care which datatype is returning 
 async function dbConnect():Promise <void> {
     if(connection.isConnected){
         console.log("Already connected to db");
